@@ -2,6 +2,13 @@
 
 Founder-facing visual command-center experience for Lebak Cawene World.
 
+## CP-LIA-03 — Reference fidelity pass
+
+- Replaced the abstract winged gate ornament with a wing-spread eagle sculpture and `AINUN CORE INSIDE` shield inscription. It is a world sculpture, not a replacement for the official LYCEUM emblem.
+- Added the gate's LYCEUM | IX FABER LUDENS facade inscription, a tiered courtyard fountain, two cherry-blossom trees, and illustrative courtyard markers for Pak Guru Aidan, Kristoper Asnawi, and Asep Sekelekton.
+- Character markers are illustrative only and are not claimed as approved master character assets. The official brand emblem binary remains pending.
+- Added responsive styling for these details. No live data, workspace routes, or operational status have been fabricated.
+
 ## CP-LIA-02 — Visual world refinement
 
 Built on `feat/lia-cp02-visual-refinement` from the accepted CP-LIA-01 foundation.

@@ -14,3 +14,15 @@
 .gate-lamps circle{filter:drop-shadow(0 0 5px rgba(255,218,140,.9))}
 .map-label.gate-label{font-size:14px;letter-spacing:1.65px}
 @media(max-width:760px){.campus-map{width:152%;left:-26%}.gate-zone:hover,.gate-zone:focus-visible{filter:none}.map-label.gate-label{font-size:13px}}
+
+/* CP-LIA-03 — approved reference details */
+.ainun-eagle{filter:drop-shadow(0 3px 3px rgba(0,0,0,.32))}
+.ainun-emblem-text{fill:#f4dfaa;text-anchor:middle;font:700 4.4px Arial,sans-serif;letter-spacing:.15px}
+.gate-inscription{fill:#f0d69a;text-anchor:middle;font:700 6px Georgia,serif;letter-spacing:.35px}
+.fountain{filter:drop-shadow(0 4px 5px rgba(0,0,0,.28))}
+.fountain path,.fountain ellipse{vector-effect:non-scaling-stroke}
+.sakura-grove{filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
+.host-marker{filter:drop-shadow(0 2px 2px rgba(0,0,0,.32))}
+.host-name{fill:#f7e9ca;text-anchor:middle;font:700 7px Arial,sans-serif;letter-spacing:.25px;paint-order:stroke;stroke:#10243b;stroke-width:2.5px;stroke-linejoin:round}
+.courtyard-hosts{pointer-events:none}
+@media(max-width:760px){.host-name{font-size:6px}.ainun-emblem-text{font-size:4px}.gate-inscription{font-size:5.5px}}
