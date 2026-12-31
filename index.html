@@ -6,16 +6,13 @@
   <meta name="theme-color" content="#081426">
   <meta name="description" content="LYCEUM | IX FABER LUDENS — LIA, Founder command center for Lebak Cawene World.">
   <title>LIA — Lebak Cawene World</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
       <button class="brand" type="button" aria-label="LYCEUM LIA home" data-home>
-        <span class="brand-art" aria-hidden="true"><span class="brand-orbit"></span><span class="brand-star">✦</span></span>
+        <span class="brand-image-slot" role="img" aria-label="Logo resmi LYCEUM belum terpasang"><span><b>LOGO RESMI</b><br>ASSET PENDING</span></span>
         <span class="brand-copy"><strong>LYCEUM <i>| IX</i></strong><small>FABER LUDENS · LIA</small></span>
       </button>
       <div class="topbar-center"><span class="eyebrow">FOUNDER COMMAND CENTER</span><span class="topbar-divider"></span><span class="world-name">Lebak Cawene World</span></div>
@@ -43,7 +40,9 @@
           <div class="world-frame">
             <div class="world-sky"></div>
             <div class="world-vignette"></div>
-            <svg class="campus-map" viewBox="0 0 1000 680" role="group" aria-label="Peta isometrik kawasan Lebak Cawene dengan tujuh zona yang dapat dipilih">
+            <svg class="campus-map" viewBox="0 0 1000 680" role="group" aria-labelledby="campus-map-title campus-map-desc">
+              <title id="campus-map-title">Peta isometrik Lebak Cawene World</title>
+              <desc id="campus-map-desc">Kampus bergaya Renaissance dengan gerbang monumental Romawi dan Pajajaran, tujuh zona, courtyard, taman, dan jalur penghubung. Pilih bangunan untuk melihat status workspace.</desc>
               <defs>
                 <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#23465a"/><stop offset="1" stop-color="#102c3b"/></linearGradient>
                 <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#f0dfbd"/><stop offset="1" stop-color="#b99d73"/></linearGradient>
@@ -52,6 +51,8 @@
                 <radialGradient id="plaza"><stop stop-color="#d6c49e" stop-opacity=".46"/><stop offset="1" stop-color="#b89b6d" stop-opacity=".04"/></radialGradient>
                 <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
                 <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+                <linearGradient id="banner-blue" x2="0" y2="1"><stop stop-color="#1d4b78"/><stop offset="1" stop-color="#0a2544"/></linearGradient>
+                <g id="gate-tower-right" class="gate-tower" transform="scale(-1 1)"><path d="M-151 34V-94L-126 -119L-101 -94V34Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/><path d="M-144 26V-91L-126 -109L-108 -91V26Z" fill="#d8c6a5"/><path d="M-137 -8V-63Q-126 -80 -115 -63V-8Z" fill="#183650" stroke="#b89969" stroke-width="3"/><path d="M-137 4H-115 M-137 -17H-115" stroke="#f1e2c4" stroke-width="3"/><path d="M-160 -94L-126 -137L-92 -94L-126 -78Z" fill="url(#roof)" stroke="#d9b977" stroke-width="3"/><path d="M-149 -99L-126 -126L-103 -99" fill="none" stroke="#6e91a5" stroke-width="3"/><path d="M-126 -137V-151" stroke="#e5c77e" stroke-width="3"/><path d="M-158 34H-99V43H-158Z" fill="#a98d64"/></g>
               </defs>
               <g class="stars" fill="#e8d8b2">
                 <circle cx="78" cy="65" r="1.3"/><circle cx="183" cy="42" r="1"/><circle cx="355" cy="71" r="1.2"/><circle cx="530" cy="35" r="1"/><circle cx="752" cy="62" r="1.2"/><circle cx="910" cy="44" r="1.3"/><circle cx="958" cy="140" r="1"/><circle cx="52" cy="208" r="1"/>
@@ -151,33 +152,103 @@
                 <text y="67" class="map-label">PASEBAN</text><text y="82" class="map-sub">RUANG PERTEMUAN</text>
               </g>
 
-              <!-- Gate foreground -->
+              <!-- Monumental Lebak Cawene gate: Roman colonnade + Pajajaran roofline -->
               <g class="zone-building gate-zone" data-zone="gerbang" tabindex="0" role="button" aria-label="Pilih Gerbang Lebak Cawene" transform="translate(500 565)">
-                <ellipse cy="74" rx="145" ry="40" class="building-shadow"/>
-                <path d="M-118 30 L-118 -2 L-90 -30 L-62 -2 L-62 30Z" fill="#c9b38c"/>
-                <path d="M62 30 L62 -2 L90 -30 L118 -2 L118 30Z" fill="#c9b38c"/>
-                <path d="M-119 -2 Q-90 -51 -61 -2" fill="none" stroke="#d9c39e" stroke-width="10"/>
-                <path d="M61 -2 Q90 -51 119 -2" fill="none" stroke="#d9c39e" stroke-width="10"/>
-                <path d="M-130 28 L-130 -5 L-90 -50 L-50 -5 L-50 28Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
-                <path d="M50 28 L50 -5 L90 -50 L130 -5 L130 28Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
-                <path d="M-139 -7 L-90 -59 L-41 -7 L-90 7Z" fill="url(#roof)" stroke="#d6b778" stroke-width="3"/>
-                <path d="M41 -7 L90 -59 L139 -7 L90 7Z" fill="url(#roof)" stroke="#d6b778" stroke-width="3"/>
-                <path d="M-76 25V-19 Q0 -83 76 -19V25Z" fill="url(#stone)" stroke="#9b805b" stroke-width="2"/>
-                <path d="M-67 25V-16 Q0 -68 67 -16V25Z" fill="#1b3852"/>
-                <path d="M-48 26V-10 Q0 -50 48 -10V26Z" fill="#081a2c"/>
-                <path d="M-28 26V-4 Q0 -29 28 -4V26Z" fill="#c9a76d"/>
-                <path d="M-20 26V2 Q0 -16 20 2V26Z" fill="#142b42"/>
-                <path d="M-148 29H148V43H-148Z" fill="#b89e77"/>
-                <path d="M-140 43H140V51H-140Z" fill="#e1d0ae"/>
-                <path d="M-122 51H122V59H-122Z" fill="#a98d64"/>
-                <path d="M-44 -9 L0 -34 L44 -9 L0 14Z" fill="#173450" stroke="#d8b66f" stroke-width="2"/>
-                <path d="M-20 -9 L0 -20 L20 -9 L0 2Z" fill="#e2c17c"/>
-                <path d="M-8 -9 L0 -14 L8 -9 L0 -4Z" fill="#23435c"/>
-                <path d="M-130 4H-105 M105 4H130" stroke="#d7bc83" stroke-width="3"/>
-                <path d="M-90 -48V-58 M90 -48V-58" stroke="#e2c27d" stroke-width="3"/>
-                <text y="91" class="map-label gate-label">GERBANG LEBAK CAWENE</text><text y="108" class="map-sub">PINTU MASUK UTAMA</text>
+                <ellipse cy="88" rx="205" ry="42" class="building-shadow"/>
+                <!-- broad ceremonial approach -->
+                <path d="M-158 36 L158 36 L194 92 L-194 92Z" fill="#8d795f" opacity=".92"/>
+                <path d="M-146 40 L146 40 L174 78 L-174 78Z" fill="url(#stone)" stroke="#d8c397" stroke-width="2"/>
+                <path d="M-132 44 L132 44 L157 68 L-157 68Z" fill="#c6b18e"/>
+                <path d="M-112 48 L112 48 L132 62 L-132 62Z" fill="#e8d9bd" opacity=".8"/>
+                <!-- side towers -->
+                <g class="gate-tower">
+                  <path d="M-151 34V-94L-126 -119L-101 -94V34Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
+                  <path d="M-144 26V-91L-126 -109L-108 -91V26Z" fill="#d8c6a5"/>
+                  <path d="M-137 -8V-63Q-126 -80 -115 -63V-8Z" fill="#183650" stroke="#b89969" stroke-width="3"/>
+                  <path d="M-137 4H-115 M-137 -17H-115" stroke="#f1e2c4" stroke-width="3"/>
+                  <path d="M-160 -94L-126 -137L-92 -94L-126 -78Z" fill="url(#roof)" stroke="#d9b977" stroke-width="3"/>
+                  <path d="M-149 -99L-126 -126L-103 -99" fill="none" stroke="#6e91a5" stroke-width="3"/>
+                  <path d="M-126 -137V-151" stroke="#e5c77e" stroke-width="3"/>
+                  <path d="M-158 34H-99V43H-158Z" fill="#a98d64"/>
+                </g>
+                <use href="#gate-tower-right" x="0" y="0"/>
+                <!-- central entablature and pediment -->
+                <path d="M-93 -75L0 -122L93 -75L0 -46Z" fill="url(#roof)" stroke="#d7b777" stroke-width="3"/>
+                <path d="M-76 -76L0 -114L76 -76L0 -54Z" fill="#355d79" stroke="#e1c58a" stroke-width="2"/>
+                <path d="M-54 -76L0 -102L54 -76" fill="none" stroke="#91aaba" stroke-width="2" opacity=".65"/>
+                <path d="M-103 -70H103V-56H-103Z" fill="#d7c39f" stroke="#a88b60" stroke-width="2"/>
+                <path d="M-110 -56H110V-45H-110Z" fill="#b99d73"/>
+                <!-- monumental columns -->
+                <path d="M-91 -48H-73V29H-91Z M73 -48H91V29H73Z" fill="#f0e3c9" stroke="#b49a70" stroke-width="2"/>
+                <path d="M-98 -49H-66V-42H-98Z M66 -49H98V-42H66Z M-98 27H-66V35H-98Z M66 27H98V35H66Z" fill="#c4ab82"/>
+                <path d="M-44 -40H-30V27H-44Z M30 -40H44V27H30Z" fill="#e8d8ba" stroke="#b69a6b" stroke-width="2"/>
+                <path d="M-49 -42H-25V-35H-49Z M25 -42H49V-35H25Z M-49 26H-25V33H-49Z M25 26H49V33H25Z" fill="#c4ab82"/>
+                <!-- central arch -->
+                <path d="M-67 30V-7Q0 -91 67 -7V30Z" fill="#e5d5b6" stroke="#9f835c" stroke-width="3"/>
+                <path d="M-54 30V-6Q0 -70 54 -6V30Z" fill="#17324d" stroke="#d5b77c" stroke-width="3"/>
+                <path d="M-40 30V-2Q0 -51 40 -2V30Z" fill="#081a2d"/>
+                <path d="M-24 30V4Q0 -22 24 4V30Z" fill="#c6a66d"/>
+                <path d="M-16 30V8Q0 -9 16 8V30Z" fill="#102942"/>
+                <!-- arch keystone and ornamental band -->
+                <path d="M-23 -48L0 -62L23 -48L0 -34Z" fill="#1a3a59" stroke="#e0c17c" stroke-width="2"/>
+                <path d="M-12 -48L0 -55L12 -48L0 -41Z" fill="#e5c981"/>
+                <path d="M-100 35H100V43H-100Z" fill="#f0e2c7"/>
+                <path d="M-111 43H111V51H-111Z" fill="#a98d64"/>
+                <!-- abstract winged stone sculpture, not the official brand emblem -->
+                <g class="gate-sculpture" aria-hidden="true">
+                  <path d="M-12 -125Q-45 -157 -91 -143Q-69 -137 -53 -119Q-79 -126 -105 -112Q-76 -109 -53 -96Q-75 -95 -91 -79Q-53 -80 -22 -96Z" fill="#e5e0d3" stroke="#9e9a8d" stroke-width="2"/>
+                  <path d="M12 -125Q45 -157 91 -143Q69 -137 53 -119Q79 -126 105 -112Q76 -109 53 -96Q75 -95 91 -79Q53 -80 22 -96Z" fill="#e5e0d3" stroke="#9e9a8d" stroke-width="2"/>
+                  <path d="M-8 -137L0 -154L8 -137L14 -113L0 -101L-14 -113Z" fill="#f1e6cf" stroke="#a58c61" stroke-width="2"/>
+                  <path d="M-8 -112L0 -104L8 -112L0 -96Z" fill="#d7b977"/>
+                  <path d="M-3 -153L0 -163L3 -153" fill="none" stroke="#e6c77d" stroke-width="2"/>
+                </g>
+                <!-- ceremonial blue banners -->
+                <g class="gate-banner" aria-hidden="true">
+                  <path d="M-176 -119V28" stroke="#c9a96e" stroke-width="4"/>
+                  <path d="M-172 -112H-137V-19L-154 -7L-172 -19Z" fill="#123c69" stroke="#d8b66f" stroke-width="2"/>
+                  <path d="M-166 -104H-143V-27" fill="none" stroke="#6484a0" stroke-width="1.5"/>
+                  <text x="-154" y="-79" class="banner-text"><tspan x="-154">VENI</tspan><tspan x="-154" dy="15">VIDI</tspan><tspan x="-154" dy="15">VICI</tspan></text>
+                  <path d="M176 -119V28" stroke="#c9a96e" stroke-width="4"/>
+                  <path d="M172 -112H137V-19L154 -7L172 -19Z" fill="#123c69" stroke="#d8b66f" stroke-width="2"/>
+                  <path d="M166 -104H143V-27" fill="none" stroke="#6484a0" stroke-width="1.5"/>
+                  <text x="154" y="-79" class="banner-text"><tspan x="154">SILIH ASAH</tspan><tspan x="154" dy="15">SILIH ASIH</tspan><tspan x="154" dy="15">SILIH ASUH</tspan></text>
+                </g>
+                <!-- five-star Persib garden plaque -->
+                <g class="persib-plaque" transform="translate(-236 -55)" aria-hidden="true">
+                  <path d="M-54 -20L54 -20L62 29L-62 29Z" fill="#102c4b" stroke="#d2ae6b" stroke-width="3"/>
+                  <text x="0" y="-2" class="plaque-copy">PERSIB CAHAYA ASIA</text>
+                  <text x="0" y="12" class="plaque-copy">PERSIB SANG PENAKLUK</text>
+                  <text x="0" y="25" class="plaque-stars">★ ★ ★ ★ ★</text>
+                </g>
+                <!-- white tiger garden guardians -->
+                <g class="tiger-guardian" transform="translate(-204 22)" aria-hidden="true">
+                  <ellipse cx="0" cy="4" rx="34" ry="13" fill="#e9e5d9" stroke="#5c6670" stroke-width="1.5"/>
+                  <circle cx="27" cy="-3" r="10" fill="#f1eee4" stroke="#5c6670" stroke-width="1.5"/>
+                  <path d="M22 -11L19 -20L29 -16L34 -10" fill="#f1eee4" stroke="#5c6670" stroke-width="1.3"/>
+                  <path d="M-28 2Q-47 -12 -40 -24" fill="none" stroke="#f1eee4" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M-15 -7L-8 2 M-1 -9L5 1 M13 -7L18 0 M28 -7L32 -1" stroke="#354252" stroke-width="3"/>
+                  <path d="M-16 12L-17 20 M7 13L8 20" stroke="#eee9df" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="30" cy="-4" r="1.5" fill="#1d2936"/>
+                </g>
+                <g class="tiger-guardian" transform="translate(204 22) scale(-1 1)" aria-hidden="true">
+                  <ellipse cx="0" cy="4" rx="34" ry="13" fill="#e9e5d9" stroke="#5c6670" stroke-width="1.5"/>
+                  <circle cx="27" cy="-3" r="10" fill="#f1eee4" stroke="#5c6670" stroke-width="1.5"/>
+                  <path d="M22 -11L19 -20L29 -16L34 -10" fill="#f1eee4" stroke="#5c6670" stroke-width="1.3"/>
+                  <path d="M-28 2Q-47 -12 -40 -24" fill="none" stroke="#f1eee4" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M-15 -7L-8 2 M-1 -9L5 1 M13 -7L18 0 M28 -7L32 -1" stroke="#354252" stroke-width="3"/>
+                  <path d="M-16 12L-17 20 M7 13L8 20" stroke="#eee9df" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="30" cy="-4" r="1.5" fill="#1d2936"/>
+                </g>
+                <!-- ornamental lamp posts -->
+                <g class="gate-lamps" aria-hidden="true">
+                  <path d="M-190 23V-20 M190 23V-20" stroke="#bba174" stroke-width="4"/>
+                  <path d="M-198 -20L-190 -34L-182 -20Z M182 -20L190 -34L198 -20Z" fill="#e5c67f" stroke="#9d805b" stroke-width="1.5"/>
+                  <circle cx="-190" cy="-19" r="4" fill="#ffe2a0"/><circle cx="190" cy="-19" r="4" fill="#ffe2a0"/>
+                </g>
+                <text y="112" class="map-label gate-label">GERBANG LEBAK CAWENE</text>
+                <text y="129" class="map-sub">PINTU MASUK UTAMA</text>
               </g>
-            </svg>
+              </svg>
             <div class="map-caption"><span class="caption-line"></span><span>ROMAN ORDER · PAJAJARAN SOUL</span><span class="caption-line"></span></div>
             <div class="map-hint"><span class="pulse-ring"></span> Pilih bangunan untuk melihat detail</div>
           </div>

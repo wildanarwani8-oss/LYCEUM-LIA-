@@ -2,6 +2,18 @@
 
 Founder-facing visual command-center experience for Lebak Cawene World.
 
+## CP-LIA-02 — Visual world refinement
+
+Built on `feat/lia-cp02-visual-refinement` from the accepted CP-LIA-01 foundation.
+
+### Visual changes
+
+- Refined the main Gerbang Lebak Cawene into a monumental Roman–Pajajaran gateway with paired towers, domed rooflines, a colonnade, layered arch, ceremonial stairs, and blue/gold banners.
+- Added the reference's winged stone sculpture motif as architecture, paired white tiger garden guardians, the five-star Persib plaque, and warm ceremonial lamps.
+- Added accessible SVG title and description; the map remains selectable by zone and is still a command-center navigation surface, not a game.
+- Removed external Google Fonts requests so the preview remains self-contained and free-first.
+- Kept the official LYCEUM emblem explicitly marked as pending; the supplied full-screen reference is not cropped or treated as the original logo asset.
+
 ## CP-LIA-01 — Frontend foundation
 
 Implemented on `feat/lia-cp01-foundation` as a static, mobile-first frontend.
@@ -21,7 +33,7 @@ Implemented on `feat/lia-cp01-foundation` as a static, mobile-first frontend.
 
 - Official logo binary is not yet verified in this repository. The header intentionally shows an asset-pending placeholder. The exact original artwork must be supplied before it can be integrated; no substitute logo is permitted.
 - Zone routes, live project status, agent activity, task feeds, and approval data are not connected. Workspace entry stays disabled until those sources are verified.
-- The campus artwork is the first custom vector composition, not the final high-detail architectural illustration.
+- The campus artwork is an evolving custom vector composition; CP-LIA-02 improves the main gate but is not yet a pixel-level reproduction of the reference.
 - GitHub Pages deployment has not been enabled in this checkpoint.
 
 ## Principles
