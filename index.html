@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="LYCEUM | IX FABER LUDENS — LIA, Founder command center for Lebak Cawene World.">
+  <title>LIA — Lebak Cawene World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" type="button" aria-label="LYCEUM LIA home" data-home>
+        <span class="brand-art" aria-hidden="true"><span class="brand-orbit"></span><span class="brand-star">✦</span></span>
+        <span class="brand-copy"><strong>LYCEUM <i>| IX</i></strong><small>FABER LUDENS · LIA</small></span>
+      </button>
+      <div class="topbar-center"><span class="eyebrow">FOUNDER COMMAND CENTER</span><span class="topbar-divider"></span><span class="world-name">Lebak Cawene World</span></div>
+      <div class="topbar-right"><span class="connection-dot"></span><span class="connection-label">MODE PRATINJAU</span><button class="icon-button" type="button" aria-label="Tentang LIA" data-about>?</button></div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Navigasi utama">
+        <div class="side-label">WORLD DIRECTORY</div>
+        <button class="nav-link active" data-home><span class="nav-glyph">⌂</span><span>Gerbang Utama</span><span class="nav-dot"></span></button>
+        <div class="side-separator"></div>
+        <div class="side-label">TUJUH ZONA</div>
+        <nav id="zone-nav" class="zone-nav" aria-label="Tujuh zona Lebak Cawene"></nav>
+        <div class="sidebar-foot"><span class="foot-mark">✧</span><span>Renaissance<br><b>Cosmic Intelligence</b></span></div>
+      </aside>
+
+      <main class="main-content">
+        <section class="welcome-row">
+          <div><p class="eyebrow gold">SELAMAT DATANG KEMBALI</p><h1>Lebak Cawene <em>World</em></h1><p class="welcome-sub">Satu gerbang untuk melihat, memahami, dan mengarahkan seluruh ekosistem LYCEUM.</p></div>
+          <div class="date-chip"><span class="date-sun">◷</span><span><b id="local-time">--:--</b><small>WAKTU LOKAL</small></span></div>
+        </section>
+
+        <section class="world-section" aria-label="Peta dunia Lebak Cawene">
+          <div class="world-heading"><div><span class="section-kicker">THE LIVING CAMPUS</span><h2>Jelajahi kawasan akademi</h2></div><div class="map-legend"><span><i class="legend-gold"></i> Zona terpilih</span><span><i class="legend-pale"></i> Pratinjau visual</span></div></div>
+          <div class="world-frame">
+            <div class="world-sky"></div>
+            <div class="world-vignette"></div>
+            <svg class="campus-map" viewBox="0 0 1000 680" role="group" aria-label="Peta isometrik kawasan Lebak Cawene dengan tujuh zona yang dapat dipilih">
+              <defs>
+                <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#23465a"/><stop offset="1" stop-color="#102c3b"/></linearGradient>
+                <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#f0dfbd"/><stop offset="1" stop-color="#b99d73"/></linearGradient>
+                <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#315b79"/><stop offset="1" stop-color="#142b48"/></linearGradient>
+                <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f4dfad"/><stop offset="1" stop-color="#b88a45"/></linearGradient>
+                <radialGradient id="plaza"><stop stop-color="#d6c49e" stop-opacity=".46"/><stop offset="1" stop-color="#b89b6d" stop-opacity=".04"/></radialGradient>
+                <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+                <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+              </defs>
+              <g class="stars" fill="#e8d8b2">
+                <circle cx="78" cy="65" r="1.3"/><circle cx="183" cy="42" r="1"/><circle cx="355" cy="71" r="1.2"/><circle cx="530" cy="35" r="1"/><circle cx="752" cy="62" r="1.2"/><circle cx="910" cy="44" r="1.3"/><circle cx="958" cy="140" r="1"/><circle cx="52" cy="208" r="1"/>
+              </g>
+              <path class="distant-ridge" d="M0 250 Q130 160 240 220 T490 210 T760 190 T1000 225 V470 H0Z" fill="#19364a" opacity=".55"/>
+              <ellipse cx="500" cy="385" rx="455" ry="260" fill="url(#ground)" stroke="#527080" stroke-opacity=".35" stroke-width="2"/>
+              <ellipse cx="500" cy="385" rx="420" ry="230" fill="none" stroke="#c9b17f" stroke-opacity=".12" stroke-dasharray="3 12"/>
+              <path d="M500 594 L500 465 Q500 440 500 420 L500 300" class="main-path"/>
+              <path d="M290 174 Q350 240 420 330 L500 420 L700 174 M145 335 Q265 350 390 400 L500 420 L840 335 M230 475 Q335 450 420 430" class="side-path"/>
+              <ellipse cx="500" cy="455" rx="180" ry="75" fill="url(#plaza)"/>
+              <ellipse cx="500" cy="455" rx="135" ry="53" fill="none" stroke="#e0c99a" stroke-opacity=".26" stroke-width="2"/>
+              <ellipse cx="500" cy="455" rx="90" ry="35" fill="none" stroke="#e0c99a" stroke-opacity=".18" stroke-dasharray="3 7"/>
+              <g class="plaza-center"><path d="M500 426 L532 444 L500 462 L468 444Z" fill="#d8c29b" opacity=".65"/><path d="M500 434 L520 445 L500 456 L480 445Z" fill="#28495b"/><circle cx="500" cy="445" r="5" fill="#d9b56e"/></g>
+              <g class="water-feature"><path d="M104 444 Q145 421 186 444 Q145 466 104 444Z" fill="#2b7380" opacity=".8"/><path d="M117 444 Q145 434 173 444" fill="none" stroke="#9dd0c9" stroke-opacity=".7"/></g>
+              <g class="garden-patch"><path d="M780 515 Q850 476 918 520 Q852 565 780 515Z" fill="#315d50"/><path d="M795 515 Q850 493 903 520" fill="none" stroke="#b3b17a" stroke-opacity=".35"/></g>
+
+              <!-- Landscape trees -->
+              <g class="trees">
+                <g transform="translate(95 305)"><ellipse cy="17" rx="20" ry="7" fill="#071a26" opacity=".35"/><path d="M0 13V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-17" r="22" fill="#416d59"/><circle cx="-11" cy="-22" r="12" fill="#5b8263"/></g>
+                <g transform="translate(205 95)"><path d="M0 12V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-19" r="21" fill="#355f52"/><circle cx="10" cy="-25" r="11" fill="#668766"/></g>
+                <g transform="translate(805 95)"><path d="M0 12V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-19" r="21" fill="#355f52"/><circle cx="-10" cy="-25" r="11" fill="#668766"/></g>
+                <g transform="translate(928 315)"><path d="M0 12V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-19" r="22" fill="#416d59"/><circle cx="10" cy="-25" r="11" fill="#668766"/></g>
+                <g transform="translate(115 540)"><path d="M0 12V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-19" r="21" fill="#355f52"/><circle cx="-10" cy="-25" r="11" fill="#668766"/></g>
+                <g transform="translate(900 570)"><path d="M0 12V-8" stroke="#9a8058" stroke-width="5"/><circle cy="-19" r="21" fill="#355f52"/><circle cx="10" cy="-25" r="11" fill="#668766"/></g>
+              </g>
+
+              <!-- Pawiyatan -->
+              <g class="zone-building" data-zone="pawiyatan" tabindex="0" role="button" aria-label="Pilih Pawiyatan Akademi" transform="translate(290 174)">
+                <ellipse cy="52" rx="94" ry="30" class="building-shadow"/>
+                <path d="M-80 10 L0 -30 L80 10 L0 48Z" fill="#8d795f"/><path d="M-76 8 L0 -30 L76 8 L0 43Z" fill="url(#roof)"/>
+                <path d="M-58 8 L0 -20 L58 8 L0 37Z" fill="#416781"/><path d="M-70 18 L0 54 L70 18 L0 -18Z" fill="url(#stone)"/>
+                <path d="M-62 17 L-62 45 L0 76 L62 45 L62 17 L0 48Z" fill="#d7c5a3"/>
+                <g class="columns"><path d="M-43 28V58 M-15 41V70 M15 41V70 M43 28V58" stroke="#f4e6ca" stroke-width="7"/><path d="M-48 27H-38 M-20 40H-10 M10 40H20 M38 27H48" stroke="#a98e66" stroke-width="3"/></g>
+                <path d="M-56 17 L0 -11 L56 17 L0 45Z" fill="url(#roof)" stroke="#d7b978" stroke-width="2"/>
+                <path d="M-14 -13 L0 -28 L14 -13" fill="none" stroke="#d9bb7c" stroke-width="3"/>
+                <text y="91" class="map-label">PAWIYATAN</text><text y="106" class="map-sub">AKADEMI</text>
+              </g>
+
+              <!-- Library -->
+              <g class="zone-building" data-zone="perpustakaan" tabindex="0" role="button" aria-label="Pilih Perpustakaan" transform="translate(700 174)">
+                <ellipse cy="49" rx="85" ry="26" class="building-shadow"/>
+                <path d="M-70 8 L0 -27 L70 8 L0 43Z" fill="url(#roof)"/>
+                <path d="M-62 18 L0 49 L62 18 L0 -13Z" fill="url(#stone)"/>
+                <path d="M-50 20 L-50 43 L0 67 L50 43 L50 20 L0 45Z" fill="#cbb895"/>
+                <path d="M-43 13 L0 -9 L43 13 L0 35Z" fill="#274663" stroke="#d3b577" stroke-width="2"/>
+                <path d="M-32 26V49 M-10 37V60 M10 37V60 M32 26V49" stroke="#f0dfbd" stroke-width="6"/>
+                <path d="M-16 -18 Q0 -34 16 -18 L0 -9Z" fill="#d7bb83"/>
+                <path d="M-5 -24V-35 M5 -24V-35" stroke="#d9bd84" stroke-width="2"/>
+                <text y="82" class="map-label">PERPUSTAKAAN</text><text y="97" class="map-sub">ARSIP & PENGETAHUAN</text>
+              </g>
+
+              <!-- Garden knowledge zone -->
+              <g class="zone-building garden-zone" data-zone="kebon" tabindex="0" role="button" aria-label="Pilih Kebon Pangaweruh" transform="translate(150 345)">
+                <ellipse cy="40" rx="92" ry="29" class="building-shadow"/>
+                <path d="M-85 18 Q-45 -10 0 9 Q50 -14 86 18 Q46 52 0 39 Q-48 56 -85 18Z" fill="#315c4d" stroke="#77906d" stroke-opacity=".5"/>
+                <path d="M-56 13 Q-22 -3 0 13 Q25 -2 55 13" fill="none" stroke="#b2bb87" stroke-opacity=".6" stroke-width="2"/>
+                <path d="M-30 12 L0 -7 L30 12 L0 29Z" fill="#b89c70"/><path d="M-26 10 L0 -7 L26 10 L0 25Z" fill="url(#roof)"/>
+                <path d="M-22 13V29 M0 24V39 M22 13V29" stroke="#e9d8b7" stroke-width="4"/>
+                <circle cx="-62" cy="8" r="8" fill="#7d9c70"/><circle cx="65" cy="9" r="10" fill="#638a68"/><circle cx="43" cy="32" r="7" fill="#91a776"/>
+                <text y="70" class="map-label">KEBON PANGAWERUH</text><text y="85" class="map-sub">TAMAN RISET</text>
+              </g>
+
+              <!-- Faber Studio -->
+              <g class="zone-building" data-zone="faber" tabindex="0" role="button" aria-label="Pilih Faber Studio" transform="translate(840 345)">
+                <ellipse cy="45" rx="92" ry="29" class="building-shadow"/>
+                <path d="M-79 13 L-20 -15 L72 13 L13 42Z" fill="#8e7658"/><path d="M-75 9 L-20 -19 L72 9 L13 37Z" fill="url(#roof)"/>
+                <path d="M-68 20 L13 58 L67 31 L-14 -7Z" fill="url(#stone)"/>
+                <path d="M-56 21V47 M-22 37V62 M12 22V48 M46 37V53" stroke="#f0dfbd" stroke-width="5"/>
+                <path d="M-62 17 L-20 -4 L58 26 L16 47Z" fill="#315773" stroke="#d6b777" stroke-width="2"/>
+                <path d="M-35 19L-18 11L-1 19L-18 27Z M7 35L24 27L41 35L24 43Z" fill="#f3c77e" opacity=".7"/>
+                <path d="M62 9L82 0L82 30L62 40Z" fill="#18334d"/>
+                <text y="82" class="map-label">FABER STUDIO</text><text y="97" class="map-sub">ATELIER KREASI</text>
+              </g>
+
+              <!-- Bale Pangawasa -->
+              <g class="zone-building anchor-zone" data-zone="bale" tabindex="0" role="button" aria-label="Pilih Bale Pangawasa" transform="translate(500 292)">
+                <ellipse cy="65" rx="125" ry="38" class="building-shadow"/>
+                <path d="M-104 15 L0 -37 L104 15 L0 68Z" fill="#887253"/>
+                <path d="M-96 11 L0 -37 L96 11 L0 60Z" fill="url(#roof)"/>
+                <path d="M-76 12 L0 -25 L76 12 L0 50Z" fill="#456c83"/>
+                <path d="M-86 28 L0 71 L86 28 L0 -14Z" fill="url(#stone)"/>
+                <path d="M-77 28V61 M-39 47V80 M0 61V91 M39 47V80 M77 28V61" stroke="#f2e2c4" stroke-width="8"/>
+                <path d="M-90 27 L0 -18 L90 27" fill="none" stroke="#e2c384" stroke-width="4"/>
+                <path d="M-55 14 L0 -13 L55 14 L0 42Z" fill="#1a3554" stroke="#e0c184" stroke-width="2"/>
+                <path d="M-28 19 L0 5 L28 19 L0 33Z" fill="#d4b36e"/>
+                <path d="M-18 20V42 M18 20V42" stroke="#f0dfbd" stroke-width="5"/>
+                <text y="110" class="map-label">BALE PANGAWASA</text><text y="125" class="map-sub">PUSAT KEWENANGAN</text>
+              </g>
+
+              <!-- Paseban pavilion -->
+              <g class="zone-building pavilion-zone" data-zone="paseban" tabindex="0" role="button" aria-label="Pilih Paseban" transform="translate(230 490)">
+                <ellipse cy="35" rx="66" ry="21" class="building-shadow"/>
+                <path d="M-55 2 L0 -25 L55 2 L0 29Z" fill="url(#roof)" stroke="#d5b779" stroke-width="2"/>
+                <path d="M-46 8 L0 32 L46 8 L0 -16Z" fill="#c9b28c"/>
+                <path d="M-40 10V33 M-15 22V44 M15 22V44 M40 10V33" stroke="#e8d8bb" stroke-width="5"/>
+                <path d="M-51 8 L0 34 L51 8" fill="none" stroke="#a88c61" stroke-width="3"/>
+                <text y="67" class="map-label">PASEBAN</text><text y="82" class="map-sub">RUANG PERTEMUAN</text>
+              </g>
+
+              <!-- Gate foreground -->
+              <g class="zone-building gate-zone" data-zone="gerbang" tabindex="0" role="button" aria-label="Pilih Gerbang Lebak Cawene" transform="translate(500 565)">
+                <ellipse cy="74" rx="145" ry="40" class="building-shadow"/>
+                <path d="M-118 30 L-118 -2 L-90 -30 L-62 -2 L-62 30Z" fill="#c9b38c"/>
+                <path d="M62 30 L62 -2 L90 -30 L118 -2 L118 30Z" fill="#c9b38c"/>
+                <path d="M-119 -2 Q-90 -51 -61 -2" fill="none" stroke="#d9c39e" stroke-width="10"/>
+                <path d="M61 -2 Q90 -51 119 -2" fill="none" stroke="#d9c39e" stroke-width="10"/>
+                <path d="M-130 28 L-130 -5 L-90 -50 L-50 -5 L-50 28Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
+                <path d="M50 28 L50 -5 L90 -50 L130 -5 L130 28Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
+                <path d="M-139 -7 L-90 -59 L-41 -7 L-90 7Z" fill="url(#roof)" stroke="#d6b778" stroke-width="3"/>
+                <path d="M41 -7 L90 -59 L139 -7 L90 7Z" fill="url(#roof)" stroke="#d6b778" stroke-width="3"/>
+                <path d="M-76 25V-19 Q0 -83 76 -19V25Z" fill="url(#stone)" stroke="#9b805b" stroke-width="2"/>
+                <path d="M-67 25V-16 Q0 -68 67 -16V25Z" fill="#1b3852"/>
+                <path d="M-48 26V-10 Q0 -50 48 -10V26Z" fill="#081a2c"/>
+                <path d="M-28 26V-4 Q0 -29 28 -4V26Z" fill="#c9a76d"/>
+                <path d="M-20 26V2 Q0 -16 20 2V26Z" fill="#142b42"/>
+                <path d="M-148 29H148V43H-148Z" fill="#b89e77"/>
+                <path d="M-140 43H140V51H-140Z" fill="#e1d0ae"/>
+                <path d="M-122 51H122V59H-122Z" fill="#a98d64"/>
+                <path d="M-44 -9 L0 -34 L44 -9 L0 14Z" fill="#173450" stroke="#d8b66f" stroke-width="2"/>
+                <path d="M-20 -9 L0 -20 L20 -9 L0 2Z" fill="#e2c17c"/>
+                <path d="M-8 -9 L0 -14 L8 -9 L0 -4Z" fill="#23435c"/>
+                <path d="M-130 4H-105 M105 4H130" stroke="#d7bc83" stroke-width="3"/>
+                <path d="M-90 -48V-58 M90 -48V-58" stroke="#e2c27d" stroke-width="3"/>
+                <text y="91" class="map-label gate-label">GERBANG LEBAK CAWENE</text><text y="108" class="map-sub">PINTU MASUK UTAMA</text>
+              </g>
+            </svg>
+            <div class="map-caption"><span class="caption-line"></span><span>ROMAN ORDER · PAJAJARAN SOUL</span><span class="caption-line"></span></div>
+            <div class="map-hint"><span class="pulse-ring"></span> Pilih bangunan untuk melihat detail</div>
+          </div>
+          <div class="mobile-zone-list" id="mobile-zone-list" aria-label="Daftar zona"></div>
+        </section>
+
+        <section class="founder-desk">
+          <div class="desk-heading"><div><span class="section-kicker">FOUNDER DESK</span><h2>Ruang kendali</h2></div><span class="data-state"><i></i> Menunggu integrasi data</span></div>
+          <div class="desk-grid">
+            <article class="desk-card priority-card"><div class="card-symbol">✧</div><div><span class="card-label">PRIORITAS FOUNDER</span><h3>Belum ada data prioritas</h3><p>Panel ini akan menampilkan agenda dan keputusan dari sumber kerja yang terhubung.</p></div><span class="card-arrow">↗</span></article>
+            <article class="desk-card"><div class="card-symbol">⌘</div><div><span class="card-label">AKTIVITAS EKOSISTEM</span><h3>Belum terhubung</h3><p>Aktivitas agen dan proyek hanya muncul setelah tersedia feed terverifikasi.</p></article>
+            <article class="desk-card"><div class="card-symbol">◈</div><div><span class="card-label">KEPUTUSAN & PERSETUJUAN</span><h3>Belum tersedia</h3><p>Riwayat keputusan akan ditampilkan dari sistem otorisasi resmi.</p></article>
+          </div>
+        </section>
+        <footer class="page-footer"><span>LYCEUM | IX FABER LUDENS</span><span>LEBAK CAWENE WORLD · LIA</span><span>FOUNDATION PREVIEW 01</span></footer>
+      </main>
+
+      <aside class="detail-panel" id="detail-panel" aria-live="polite" aria-label="Detail zona">
+        <div class="panel-top"><span class="section-kicker">ZONE OVERVIEW</span><button class="close-panel" type="button" aria-label="Tutup detail" data-close>×</button></div>
+        <div class="panel-empty" id="panel-empty"><div class="panel-emblem">✧</div><span class="eyebrow gold">LEBAK CAWENE WORLD</span><h2>Pilih sebuah zona</h2><p>Ketuk salah satu bangunan di peta untuk membuka ringkasan dan status workspace-nya.</p></div>
+        <div class="panel-content" id="panel-content" hidden>
+          <div class="zone-index" id="zone-index">ZONE 01</div><h2 id="zone-title">Gerbang</h2><p class="zone-subtitle" id="zone-subtitle"></p>
+          <div class="panel-rule"></div>
+          <p class="panel-description" id="zone-description"></p>
+          <div class="status-box"><span class="status-dot"></span><div><b id="zone-status">Belum terhubung</b><small id="zone-status-note">Status integrasi</small></div></div>
+          <div class="panel-actions"><button class="primary-action" id="workspace-action" type="button" disabled>Workspace belum tersedia <span>↗</span></button><p>Antarmuka workspace akan aktif setelah route dan data sumber diverifikasi.</p></div>
+        </div>
+        <div class="panel-bottom"><span class="mini-seal">IX</span><span>Informasi ditampilkan berdasarkan<br>ketersediaan sumber data.</span></div>
+      </aside>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
