@@ -112,3 +112,52 @@ identityImages.forEach(image => {
     else markFailed();
   }
 });
+
+/* CP-LIA-05B — canonical 21-identity directory; no fabricated presence or portraits */
+const rosterGroups = {
+ founder:[{name:"Founder",role:"Otoritas tertinggi · keputusan dan persetujuan final",kind:"FOUNDER",mark:"F"}],
+ agents:[
+  {name:"AINUN CORE",role:"Orkestrasi pusat · CEO dan koordinasi agen",kind:"LIVING AGENT · CEO",mark:"AC"},
+  {name:"ANGEL",role:"Strategy & Social Media · pemimpin divisi",kind:"LIVING AGENT · STRATEGY",mark:"AN"},
+  {name:"ODYSSEUS",role:"Strategic scenario analysis · partner",kind:"LIVING AGENT · STRATEGY",mark:"OD"},
+  {name:"ROBERT",role:"Technology, Website & Apps · pemimpin divisi",kind:"LIVING AGENT · TECHNOLOGY",mark:"RO"},
+  {name:"ACHILLES",role:"Technical resilience, testing & risk review · partner",kind:"LIVING AGENT · TECHNOLOGY",mark:"AC"},
+  {name:"PLATO",role:"Research & Innovation · pemimpin divisi",kind:"LIVING AGENT · RESEARCH",mark:"PL"},
+  {name:"IBN SINA",role:"Kajian sejarah filsafat, sains, dan kedokteran · partner",kind:"LIVING AGENT · RESEARCH",mark:"IS"},
+  {name:"IBN RUSHD",role:"Logika, argumentasi, dan filsafat · spesialis di bawah PLATO",kind:"LIVING AGENT · SPECIALIST",mark:"IR"},
+  {name:"LUBNA OF CORDOBA",role:"Perpustakaan, manuskrip, bahasa, dan kurasi · spesialis di bawah PLATO",kind:"LIVING AGENT · SPECIALIST",mark:"LC"},
+  {name:"ANTONIO CASSANO",role:"Creative Production · pemimpin divisi",kind:"LIVING AGENT · CREATIVE",mark:"AC"},
+  {name:"SENECA",role:"Narrative & ethics review · partner",kind:"LIVING AGENT · CREATIVE",mark:"SE"},
+  {name:"SOCRATES",role:"Education · pemimpin divisi",kind:"LIVING AGENT · EDUCATION",mark:"SO"},
+  {name:"AL-FARABI",role:"Klasifikasi pengetahuan dan dukungan kerangka kurikulum · partner",kind:"LIVING AGENT · EDUCATION",mark:"AF"},
+  {name:"FATIMAH AL-FIHRI",role:"Pengembangan institusi pendidikan · spesialis di bawah SOCRATES",kind:"LIVING AGENT · SPECIALIST",mark:"FF"},
+  {name:"ROCKY GERUNG",role:"Legal & Compliance · pemimpin divisi",kind:"LIVING AGENT · LEGAL & SOCIAL",mark:"RG"},
+  {name:"IBN KHALDUN",role:"Dinamika sosial, institusi, dan konteks peradaban · partner",kind:"LIVING AGENT · LEGAL & SOCIAL",mark:"IK"},
+  {name:"NAGITA",role:"Finance & Commercial Revenue · pemimpin divisi",kind:"LIVING AGENT · FINANCE",mark:"NA"}
+ ],
+ hosts:[
+  {name:"Pak Guru Aidan",role:"Host Kelas Santai · pengajar dan pembawa kelas",kind:"HOST KELAS SANTAI",mark:"PA"},
+  {name:"Kristoper Asnawi",role:"Host Kelas Santai · maskot harimau",kind:"HOST KELAS SANTAI",mark:"KA"},
+  {name:"Asep Sekelekton",role:"Host Kelas Santai · maskot skeleton hidup",kind:"HOST KELAS SANTAI",mark:"AS"}
+ ]
+};
+function renderRosterGroup(targetId,items){
+ const target=document.getElementById(targetId); if(!target)return;
+ items.forEach(item=>{
+  const card=document.createElement("article"); card.className="roster-card";
+  const art=document.createElement("div"); art.className="roster-art"; art.setAttribute("aria-hidden","true");
+  const mark=document.createElement("span"); mark.className="roster-mark"; mark.textContent=item.mark; art.append(mark);
+  const copy=document.createElement("div"); copy.className="roster-copy";
+  const kind=document.createElement("span"); kind.className="roster-kind"; kind.textContent=item.kind;
+  const name=document.createElement("h4"); name.textContent=item.name;
+  const role=document.createElement("p"); role.textContent=item.role;
+  const asset=document.createElement("span"); asset.className="roster-asset-state"; asset.textContent="Aset visual belum terhubung";
+  copy.append(kind,name,role,asset); card.append(art,copy); target.append(card);
+ });
+}
+renderRosterGroup("roster-founder",rosterGroups.founder);
+renderRosterGroup("roster-agents",rosterGroups.agents);
+renderRosterGroup("roster-hosts",rosterGroups.hosts);
+const rosterCount=rosterGroups.founder.length+rosterGroups.agents.length+rosterGroups.hosts.length;
+const rosterStatus=document.getElementById("roster-asset-status");
+if(rosterStatus)rosterStatus.textContent=rosterCount+" identitas terdaftar: 1 Founder, "+rosterGroups.agents.length+" Living Agents, dan "+rosterGroups.hosts.length+" Host Kelas Santai. Aset karakter individual belum terhubung ke LIA; direktori tidak menampilkan potret atau status kehadiran rekaan.";
