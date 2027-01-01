@@ -12,7 +12,7 @@
   <div class="app-shell">
     <header class="topbar">
       <button class="brand" type="button" aria-label="LYCEUM LIA home" data-home>
-        <img class="brand-logo" src="https://raw.githubusercontent.com/wildanarwani8-oss/LYCEUM-IX-V2/40ceff4d53aae9a1dc9bc68185c6b99fe1cd9dea/file_0000000016448207b334b579e9206430.png" alt="Logo resmi LYCEUM | IX FABER LUDENS, lambang elang putih-biru dengan aksen emas">
+        <img class="brand-logo" src="./assets/brand/official-logo.png" alt="Logo resmi LYCEUM | IX FABER LUDENS, lambang elang putih-biru dengan aksen emas">
         <span class="brand-copy"><strong>LYCEUM <i>| IX</i></strong><small>FABER LUDENS · LIA</small></span>
       </button>
       <div class="topbar-center"><span class="eyebrow">FOUNDER COMMAND CENTER</span><span class="topbar-divider"></span><span class="world-name">Lebak Cawene World</span></div>
@@ -400,6 +400,24 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js" defer></script>
+  <script>
+    (async () => {
+      const logo = document.querySelector(".brand-logo");
+      if (!logo) return;
+      try {
+        const parts = await Promise.all(Array.from({ length: 14 }, async (_, index) => {
+          const part = String(index + 1).padStart(2, "0");
+          const response = await fetch(`./assets/brand/official-logo.part-${part}.txt`);
+          if (!response.ok) throw new Error("Logo asset part " + part + " unavailable");
+          return response.text();
+        }));
+        logo.src = "data:image/png;base64," + parts.join("");
+      } catch (error) {
+        console.error("Official LYCEUM logo could not be assembled:", error);
+        logo.alt = "Logo resmi LYCEUM belum dapat dimuat";
+      }
+    })();
+  </script>
+  <script src="./app.js?v=cp-lia-14" defer></script>
 </body>
 </html>
