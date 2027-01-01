@@ -42,7 +42,7 @@
             <div class="world-vignette"></div>
             <svg class="campus-map" viewBox="0 0 1000 680" role="group" aria-labelledby="campus-map-title campus-map-desc">
               <title id="campus-map-title">Peta isometrik Lebak Cawene World</title>
-              <desc id="campus-map-desc">Kampus bergaya Renaissance dengan gerbang monumental Romawi dan Pajajaran, tujuh zona, courtyard, taman, dan jalur penghubung. Pilih bangunan untuk melihat status workspace.</desc>
+              <desc id="campus-map-desc">Kampus bergaya Renaissance dengan gerbang monumental Romawi dan Pajajaran. Patung elang putih berkepala putih, berparuh emas, bersayap lebar simetris dengan bulu cokelat keemasan berlapis dan perisai di dada menjadi ornamen utama gerbang. Tujuh zona, courtyard, taman, dan jalur penghubung dapat dipilih untuk melihat status workspace.</desc>
               <defs>
                 <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#23465a"/><stop offset="1" stop-color="#102c3b"/></linearGradient>
                 <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#f0dfbd"/><stop offset="1" stop-color="#b99d73"/></linearGradient>
@@ -217,18 +217,66 @@
                 <path d="M-12 -48L0 -55L12 -48L0 -41Z" fill="#e5c981"/>
                 <path d="M-100 35H100V43H-100Z" fill="#f0e2c7"/>
                 <path d="M-111 43H111V51H-111Z" fill="#a98d64"/>
-                <!-- Wing-spread AINUN CORE sculpture inspired by the supplied reference; not a replacement logo asset -->
+                <!-- CP-LIA-05: eagle statue follows the Founder-supplied gate reference; separate from the official logo asset -->
                 <g class="gate-sculpture ainun-eagle" aria-hidden="true">
-                  <path d="M-10 -127Q-40 -159 -93 -151Q-75 -139 -61 -122Q-89 -133 -119 -115Q-85 -111 -59 -96Q-91 -98 -112 -76Q-69 -82 -31 -94L-13 -111Z" fill="#f1eee6" stroke="#9d9b92" stroke-width="2.5"/>
-                  <path d="M-24 -128Q-55 -149 -88 -137M-42 -115Q-72 -126 -103 -110M-49 -99Q-78 -104 -96 -88" fill="none" stroke="#b8b6ad" stroke-width="2"/>
-                  <path d="M10 -127Q40 -159 93 -151Q75 -139 61 -122Q89 -133 119 -115Q85 -111 59 -96Q91 -98 112 -76Q69 -82 31 -94L13 -111Z" fill="#f1eee6" stroke="#9d9b92" stroke-width="2.5"/>
-                  <path d="M24 -128Q55 -149 88 -137M42 -115Q72 -126 103 -110M49 -99Q78 -104 96 -88" fill="none" stroke="#b8b6ad" stroke-width="2"/>
-                  <path d="M-20 -124Q-27 -145 -12 -158L0 -169L12 -158Q27 -145 20 -124L13 -105L0 -98L-13 -105Z" fill="#f7f3e9" stroke="#a69a83" stroke-width="2"/>
-                  <path d="M-9 -151L0 -159L9 -151L0 -143Z" fill="#d7b977"/>
-                  <path d="M-7 -128L0 -119L7 -128L0 -137Z" fill="#d9b66f"/>
-                  <path d="M-4 -102L0 -94L4 -102" fill="none" stroke="#a58c61" stroke-width="2"/>
-                  <path d="M-15 -99Q0 -88 15 -99L12 -80L0 -72L-12 -80Z" fill="#163653" stroke="#d7b977" stroke-width="2"/>
-                  <text x="0" y="-88" class="ainun-emblem-text"><tspan x="0">AINUN</tspan><tspan x="0" dy="7">CORE</tspan><tspan x="0" dy="7">INSIDE</tspan></text>
+                  <defs>
+                    <linearGradient id="eagle-feather" x2="0.25" y2="1"><stop stop-color="#d9b77d"/><stop offset=".52" stop-color="#9b7046"/><stop offset="1" stop-color="#60452f"/></linearGradient>
+                    <linearGradient id="eagle-feather-light" x2="0" y2="1"><stop stop-color="#f0d6a4"/><stop offset="1" stop-color="#a77b4e"/></linearGradient>
+                    <linearGradient id="eagle-shield" x2="0" y2="1"><stop stop-color="#234b70"/><stop offset="1" stop-color="#0c2541"/></linearGradient>
+                  </defs>
+                  <!-- Broad, raised, symmetrical wings -->
+                  <g class="eagle-wing eagle-wing-left">
+                    <path d="M-17 -143Q-58 -187 -122 -204Q-113 -181 -96 -161Q-132 -179 -160 -171Q-139 -147 -112 -133Q-145 -141 -158 -119Q-121 -105 -91 -105Q-120 -91 -132 -70Q-88 -72 -49 -91L-19 -111Z" fill="#765335" stroke="#4f3928" stroke-width="3"/>
+                    <path d="M-28 -137Q-76 -177 -143 -186Q-124 -164 -105 -149Q-137 -158 -154 -145Q-126 -126 -95 -121Q-126 -112 -143 -93Q-103 -91 -72 -105L-23 -111Z" fill="url(#eagle-feather)" stroke="#5d432e" stroke-width="2"/>
+                    <g fill="url(#eagle-feather-light)" stroke="#60452f" stroke-width="1.7">
+                      <path d="M-34 -137Q-78 -177 -122 -204Q-111 -166 -84 -133Q-58 -123 -34 -137Z"/>
+                      <path d="M-43 -130Q-99 -163 -143 -186Q-123 -150 -89 -123Q-65 -119 -43 -130Z"/>
+                      <path d="M-52 -122Q-112 -145 -160 -171Q-135 -135 -96 -111Q-70 -111 -52 -122Z"/>
+                      <path d="M-59 -113Q-119 -126 -158 -145Q-132 -113 -96 -99Q-73 -102 -59 -113Z"/>
+                      <path d="M-60 -103Q-113 -105 -158 -119Q-127 -92 -91 -84Q-71 -90 -60 -103Z"/>
+                      <path d="M-48 -94Q-94 -82 -132 -70Q-94 -68 -60 -80Q-46 -84 -48 -94Z"/>
+                    </g>
+                    <g fill="#8e6541" stroke="#563d2a" stroke-width="1.4">
+                      <path d="M-22 -137Q-62 -156 -102 -158Q-82 -136 -51 -119Z"/>
+                      <path d="M-25 -124Q-73 -140 -115 -133Q-89 -115 -53 -106Z"/>
+                      <path d="M-25 -111Q-70 -119 -108 -105Q-77 -92 -47 -94Z"/>
+                    </g>
+                    <g fill="none" stroke="#e5c38b" stroke-width="1.5" opacity=".85">
+                      <path d="M-31 -139Q-78 -166 -119 -193"/>
+                      <path d="M-39 -130Q-91 -151 -137 -174"/>
+                      <path d="M-47 -119Q-104 -136 -151 -158"/>
+                      <path d="M-53 -108Q-109 -116 -149 -133"/>
+                    </g>
+                  </g>
+                  <use href="#eagle-wing-left" transform="translate(0 0) scale(-1 1)"/>
+                  <!-- White fanned tail feathers -->
+                  <g class="eagle-tail" fill="#f2eee4" stroke="#a9a69d" stroke-width="1.8">
+                    <path d="M-13 -94Q-34 -72 -43 -49Q-19 -56 -5 -80Z"/>
+                    <path d="M-8 -91Q-20 -64 -20 -42Q-3 -56 0 -80Z"/>
+                    <path d="M0 -91Q0 -61 8 -42Q15 -63 7 -89Z"/>
+                    <path d="M8 -91Q22 -64 27 -43Q34 -66 15 -92Z"/>
+                    <path d="M13 -94Q38 -72 47 -50Q23 -55 5 -80Z"/>
+                  </g>
+                  <!-- Central body and layered breast plumage -->
+                  <path d="M-27 -151Q-34 -132 -26 -110L-19 -82Q0 -66 19 -82L26 -110Q34 -132 27 -151Q0 -171 -27 -151Z" fill="#765338" stroke="#4d3828" stroke-width="3"/>
+                  <path d="M-24 -119Q-19 -100 -10 -91L0 -82L10 -91Q19 -100 24 -119Q11 -128 0 -127Q-11 -128 -24 -119Z" fill="#f0eee8" stroke="#b3afa5" stroke-width="2"/>
+                  <g fill="#fffdf7" stroke="#c4c0b7" stroke-width="1">
+                    <path d="M-22 -116Q-17 -102 -8 -96L-15 -91Q-28 -101 -27 -115Z"/>
+                    <path d="M22 -116Q17 -102 8 -96L15 -91Q28 -101 27 -115Z"/>
+                    <path d="M-14 -101Q-7 -91 0 -87Q7 -91 14 -101L9 -87H-9Z"/>
+                  </g>
+                  <!-- Frontal white eagle head and golden hooked beak -->
+                  <path d="M-22 -176Q-23 -199 0 -207Q23 -199 22 -176L17 -151Q0 -139 -17 -151Z" fill="#f8f6ef" stroke="#b9b4a9" stroke-width="2.5"/>
+                  <path d="M-16 -183Q-8 -192 0 -189Q8 -192 16 -183" fill="none" stroke="#dedbd2" stroke-width="2"/>
+                  <path d="M-16 -173Q-8 -178 -3 -172M16 -173Q8 -178 3 -172" fill="none" stroke="#7d7467" stroke-width="2.3" stroke-linecap="round"/>
+                  <path d="M-20 -169L-7 -165L-3 -155L-17 -157Z M20 -169L7 -165L3 -155L17 -157Z" fill="#e4d5b5" stroke="#b8a987" stroke-width="1.4"/>
+                  <path d="M-7 -169Q0 -176 7 -169L5 -153Q2 -147 0 -145Q-2 -147 -5 -153Z" fill="#d8ad45" stroke="#8c682d" stroke-width="2"/>
+                  <path d="M-5 -153Q0 -148 5 -153Q4 -143 0 -140Q-4 -143 -5 -153Z" fill="#b77c2d" stroke="#80572a" stroke-width="1.3"/>
+                  <!-- Chest shield: identity inscription is a sculpture detail, not the official logo -->
+                  <path d="M-25 -127Q0 -138 25 -127L21 -101Q0 -84 -21 -101Z" fill="url(#eagle-shield)" stroke="#e1c17b" stroke-width="3"/>
+                  <path d="M-18 -123Q0 -130 18 -123L15 -104Q0 -92 -15 -104Z" fill="none" stroke="#d6b574" stroke-width="1.2"/>
+                  <path d="M-9 -119Q0 -128 9 -119Q7 -111 0 -107Q-7 -111 -9 -119Z" fill="#e8d7ad" stroke="#c39d58" stroke-width="1"/>
+                  <text x="0" y="-99" class="ainun-emblem-text"><tspan x="0">AINUN</tspan><tspan x="0" dy="6">CORE INSIDE</tspan></text>
                 </g>
                 <!-- ceremonial blue banners -->
                 <g class="gate-banner" aria-hidden="true">
