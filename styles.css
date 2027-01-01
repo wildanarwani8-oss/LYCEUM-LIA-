@@ -61,3 +61,25 @@
 .ainun-eagle .eagle-wing{transform-box:fill-box;transform-origin:50% 80%}
 .ainun-eagle .eagle-tail{filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
 .ainun-eagle .ainun-emblem-text{font-size:3.5px;letter-spacing:.1px}
+
+/* CP-LIA-05B — responsive 21-identity directory */
+.roster-section{margin-top:30px}
+.roster-intro{margin:8px 0 18px;color:#9eacbb;font-size:10px;line-height:1.7;max-width:760px}
+.roster-group{margin:18px 0 22px}
+.roster-group-heading{display:flex;align-items:center;gap:12px;margin-bottom:10px;padding-bottom:9px;border-bottom:1px solid rgba(217,182,111,.16)}
+.roster-group-heading>span{font:600 19px var(--serif);color:var(--gold)}
+.roster-group-heading h3{margin:0;color:#eee2cc;font:600 17px var(--serif)}
+.roster-group-heading p{margin:3px 0 0;color:#8798aa;font-size:9px}
+.roster-group-heading>b{margin-left:auto;color:#b69a68;font-size:8px;letter-spacing:.1em;font-weight:600}
+.roster-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.roster-card{min-width:0;display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid rgba(217,182,111,.15);border-radius:8px;background:linear-gradient(145deg,rgba(20,43,68,.8),rgba(9,25,43,.88))}
+.roster-art{width:42px;height:48px;flex:0 0 42px;display:grid;place-items:center;border:1px solid rgba(217,182,111,.28);border-radius:5px;background:linear-gradient(145deg,#233f59,#101f34)}
+.roster-mark{font:600 15px var(--serif);color:#d9bd82;letter-spacing:-.04em}
+.roster-copy{min-width:0}
+.roster-kind{display:block;color:#b99c67;font-size:7px;letter-spacing:.08em;line-height:1.45}
+.roster-copy h4{margin:4px 0;color:#f0e5d3;font:600 13px var(--serif);overflow-wrap:anywhere}
+.roster-copy p{margin:0;color:#9eacbb;font-size:8px;line-height:1.5}
+.roster-asset-state{display:block;margin-top:6px;color:#71879a;font-size:7px;line-height:1.4}
+@media(max-width:1050px){.roster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.roster-section{margin-top:25px}.roster-grid{grid-template-columns:1fr 1fr;gap:7px}.roster-card{padding:8px;gap:7px}.roster-art{width:34px;height:40px;flex-basis:34px}.roster-mark{font-size:12px}.roster-copy h4{font-size:11px}.roster-copy p{font-size:7px}.roster-kind{font-size:6px}.roster-asset-state{font-size:6px}.roster-group-heading>b{font-size:7px}}
+@media(max-width:380px){.roster-grid{grid-template-columns:1fr}.roster-card{gap:10px}.roster-art{width:40px;height:44px;flex-basis:40px}.roster-copy h4{font-size:13px}.roster-copy p{font-size:8px}}
