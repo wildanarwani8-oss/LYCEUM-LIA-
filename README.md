@@ -95,3 +95,9 @@ Open `index.html` from a static web server or serve the repository root with any
 - `LYCEUM-IX-V2/docs/16-LIA-LEBAK-CAWENE-VISUAL-REFERENCE-BOARD.md`
 - `LYCEUM-IX-V2/docs/20-LIA-LEBAK-CAWENE-WORLD-LAYOUT-BUILDING-PLACEMENT.md`
 - `LYCEUM-IX-V2/docs/21-LIA-LEBAK-CAWENE-VISUAL-COMPOSITION-SPECIFICATION.md`
+## CP-LIA-05C — Official master asset provenance
+
+- Copied the original AINUN CORE INSIDE master from `LYCEUM-IX-V2` branch `assets/official-identity-masters-2026-12-26` into `assets/official-masters/` without conversion or recompression. Git blob SHA remains `fff26d6a2ca2a2baaf3e989c696d3d88f5f23596`.
+- The AINUN CORE roster card uses this emblem as an identity mark, not as a human portrait.
+- The official LYCEUM institutional logo master is 3,496,971 bytes. A transfer attempt to LIA did not complete; the source remains intact in IX-V2 and is not claimed as integrated.
+- A complete set of 17 individual Living Agent portrait binaries has not yet been located in the nine current IX-V2 branch trees. Several Library images are older or mismatched roster concepts and are not safe substitutes for the canonical 17-agent roster.
