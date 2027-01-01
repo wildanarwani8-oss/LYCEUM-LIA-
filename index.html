@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#081426">
   <meta name="description" content="LYCEUM | IX FABER LUDENS — LIA, Founder command center for Lebak Cawene World.">
   <title>LIA — Lebak Cawene World</title>
-  <link rel="stylesheet" href="./styles.css?v=cp-lia-17">
+  <link rel="stylesheet" href="./styles.css?v=cp-lia-18">
 </head>
 <body>
   <div class="app-shell">
@@ -60,6 +60,20 @@
               <path class="distant-ridge" d="M0 250 Q130 160 240 220 T490 210 T760 190 T1000 225 V470 H0Z" fill="#19364a" opacity=".55"/>
               <ellipse cx="500" cy="385" rx="455" ry="260" fill="url(#ground)" stroke="#527080" stroke-opacity=".35" stroke-width="2"/>
               <ellipse cx="500" cy="385" rx="420" ry="230" fill="none" stroke="#c9b17f" stroke-opacity=".12" stroke-dasharray="3 12"/>
+              <!-- CP-LIA-18: subtle stone paving and garden borders make the campus read as a connected place -->
+              <g class="campus-ground-details" aria-hidden="true">
+                <path class="campus-paving-edge" d="M500 594L500 465Q500 440 500 420L500 300M290 174Q350 240 420 330L500 420L700 174M145 335Q265 350 390 400L500 420L840 335"/>
+                <path class="campus-paving-joints" d="M489 580L511 580M489 562L511 562M489 544L511 544M489 526L511 526M489 508L511 508M489 490L511 490M489 472L511 472M489 454L511 454M489 436L511 436"/>
+                <path class="campus-garden-border" d="M86 394Q145 367 211 395M786 392Q851 365 916 394M180 554Q230 529 278 550M724 550Q775 528 824 552"/>
+                <g class="campus-stone-markers">
+                  <ellipse cx="330" cy="304" rx="7" ry="3" transform="rotate(35 330 304)"/>
+                  <ellipse cx="359" cy="338" rx="7" ry="3" transform="rotate(35 359 338)"/>
+                  <ellipse cx="390" cy="370" rx="7" ry="3" transform="rotate(35 390 370)"/>
+                  <ellipse cx="670" cy="304" rx="7" ry="3" transform="rotate(-35 670 304)"/>
+                  <ellipse cx="641" cy="338" rx="7" ry="3" transform="rotate(-35 641 338)"/>
+                  <ellipse cx="610" cy="370" rx="7" ry="3" transform="rotate(-35 610 370)"/>
+                </g>
+              </g>
               <path d="M500 594 L500 465 Q500 440 500 420 L500 300" class="main-path"/>
               <path d="M290 174 Q350 240 420 330 L500 420 L700 174 M145 335 Q265 350 390 400 L500 420 L840 335 M230 475 Q335 450 420 430" class="side-path"/>
               <ellipse cx="500" cy="455" rx="180" ry="75" fill="url(#plaza)"/>
@@ -403,6 +417,6 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=cp-lia-17" defer></script>
+  <script src="./app.js?v=cp-lia-18" defer></script>
 </body>
 </html>
