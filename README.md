@@ -1,5 +1,14 @@
 # LYCEUM | IX FABER LUDENS — LIA
 
+## CP-LIA-05A — Gate eagle reference fidelity
+
+- Reworked the gate sculpture to follow the Founder-supplied reference: frontal white eagle head, gold hooked beak, broad symmetrical wings with layered brown-gold flight feathers, fanned white tail, and a blue-gold chest shield.
+- The sculpture inscription remains a world detail; it is not treated as the official LYCEUM logo asset.
+- Updated the accessible campus-map description to describe the reference-matched sculpture.
+- This is a hand-authored SVG interpretation of the supplied image, not a claim that the source image itself has been installed as a binary asset.
+- No roster assets, live agent status, official logo binary, merge, or deployment are claimed by this sub-checkpoint.
+
+
 ## CP-LIA-04 — Identity integration
 
 - Added an explicit authority banner: Founder holds final authority; AINUN CORE is CEO and coordinates agents within the Founder-approved scope.
