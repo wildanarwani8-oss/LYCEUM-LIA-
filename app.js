@@ -1,3 +1,17 @@
+/* CP-LIA-16 — responsive campus framing: central arrival axis on Android, full campus on larger screens */
+const campusMap = document.querySelector(".campus-map");
+const mobileMapFrame = window.matchMedia?.("(max-width: 760px)");
+function applyCampusMapFrame() {
+  if (!campusMap) return;
+  campusMap.setAttribute("preserveAspectRatio", mobileMapFrame?.matches ? "xMidYMid slice" : "xMidYMid meet");
+}
+applyCampusMapFrame();
+if (mobileMapFrame?.addEventListener) {
+  mobileMapFrame.addEventListener("change", applyCampusMapFrame);
+} else if (mobileMapFrame?.addListener) {
+  mobileMapFrame.addListener(applyCampusMapFrame);
+}
+
 const zones = [
   {id:"gerbang",name:"Gerbang Lebak Cawene",short:"Gerbang Utama",subtitle:"Pintu masuk utama · Selatan",description:"Landmark utama dan pintu orientasi menuju kawasan akademi. Dari sini Founder dapat menjelajahi seluruh zona Lebak Cawene World.",symbol:"⌂",status:"Pratinjau visual",note:"Dashboard dan route workspace belum tersambung."},
   {id:"bale",name:"Bale Pangawasa",short:"Bale Pangawasa",subtitle:"Pusat kewenangan · Poros utama",description:"Pusat kendali institusional untuk keputusan, arahan Founder, dan tata kelola ekosistem. Data kewenangan dan persetujuan belum tersedia di antarmuka ini.",symbol:"◇",status:"Belum terhubung",note:"API Founder dan approval belum tersedia."},

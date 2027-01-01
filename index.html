@@ -40,7 +40,7 @@
           <div class="world-frame">
             <div class="world-sky"></div>
             <div class="world-vignette"></div>
-            <svg class="campus-map" viewBox="0 0 1000 680" role="group" aria-labelledby="campus-map-title campus-map-desc">
+            <svg class="campus-map" viewBox="0 0 1000 680" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="campus-map-title campus-map-desc">
               <title id="campus-map-title">Peta isometrik Lebak Cawene World</title>
               <desc id="campus-map-desc">Kampus bergaya Renaissance dengan gerbang monumental Romawi dan Pajajaran. Patung elang putih berkepala putih, berparuh emas, bersayap lebar simetris dengan bulu cokelat keemasan berlapis dan perisai di dada menjadi ornamen utama gerbang. Tujuh zona, courtyard, taman, dan jalur penghubung dapat dipilih untuk melihat status workspace.</desc>
               <defs>
@@ -175,12 +175,15 @@
 
               <!-- Monumental Lebak Cawene gate: Roman colonnade + Pajajaran roofline -->
               <g class="zone-building gate-zone" data-zone="gerbang" tabindex="0" role="button" aria-label="Pilih Gerbang Lebak Cawene" transform="translate(500 565)">
+                <ellipse class="gate-arrival-glow" cy="77" rx="224" ry="54" fill="url(#plaza)"/>
+                <ellipse class="gate-arrival-ring" cy="76" rx="205" ry="45" fill="none" stroke="#e3c78f" stroke-opacity=".34" stroke-width="2" stroke-dasharray="2 8"/>
                 <ellipse cy="88" rx="205" ry="42" class="building-shadow"/>
                 <!-- broad ceremonial approach -->
                 <path d="M-158 36 L158 36 L194 92 L-194 92Z" fill="#8d795f" opacity=".92"/>
                 <path d="M-146 40 L146 40 L174 78 L-174 78Z" fill="url(#stone)" stroke="#d8c397" stroke-width="2"/>
                 <path d="M-132 44 L132 44 L157 68 L-157 68Z" fill="#c6b18e"/>
                 <path d="M-112 48 L112 48 L132 62 L-132 62Z" fill="#e8d9bd" opacity=".8"/>
+                <path class="gate-step-inlay" d="M-145 51H145 M-158 64H158"/>
                 <!-- side towers -->
                 <g class="gate-tower">
                   <path d="M-151 34V-94L-126 -119L-101 -94V34Z" fill="url(#stone)" stroke="#9d805b" stroke-width="2"/>
