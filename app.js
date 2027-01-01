@@ -141,12 +141,34 @@ const rosterGroups = {
   {name:"Asep Sekelekton",role:"Host Kelas Santai · maskot skeleton hidup",kind:"HOST KELAS SANTAI",mark:"AS"}
  ]
 };
+/* CP-LIA-07 — canonical character portraits from IX-V2 FINAL_MASTER_LOCKED library */
+const portraitRoot = "https://raw.githubusercontent.com/wildanarwani8-oss/LYCEUM-IC-V2/feature/lyceum-character-library-consolidation/public/assets/lyceum-character-library/";
+const agentPortraits = {
+ "AINUN CORE": "01-AINUN-CORE/ainun-core.jpg",
+ "ANGEL": "02-LIVING-AGENTS/angel.jpg",
+ "ODYSSEUS": "02-LIVING-AGENTS/odysseus.jpg",
+ "ROBERT": "02-LIVING-AGENTS/robert.jpg",
+ "ACHILLES": "02-LIVING-AGENTS/achilles.jpg",
+ "PLATO": "02-LIVING-AGENTS/plato.jpg",
+ "IBN SINA": "02-LIVING-AGENTS/ibn-sina.jpg",
+ "IBN RUSHD": "02-LIVING-AGENTS/ibn-rushd.jpg",
+ "LUBNA OF CORDOBA": "02-LIVING-AGENTS/lubna-of-cordoba.jpg",
+ "ANTONIO CASSANO": "02-LIVING-AGENTS/antonio-cassano.jpg",
+ "SENECA": "02-LIVING-AGENTS/seneca.jpg",
+ "SOCRATES": "02-LIVING-AGENTS/socrates.jpg",
+ "AL-FARABI": "02-LIVING-AGENTS/al-farabi.jpg",
+ "FATIMAH AL-FIHRI": "02-LIVING-AGENTS/fatimah-al-fihri.jpg",
+ "ROCKY GERUNG": "02-LIVING-AGENTS/rocky-gerung.jpg",
+ "IBN KHALDUN": "02-LIVING-AGENTS/ibn-khaldun.jpg",
+ "NAGITA": "02-LIVING-AGENTS/nagita.jpg"
+};
+rosterGroups.agents.forEach(item => { item.portrait = agentPortraits[item.name] ? portraitRoot + agentPortraits[item.name] : null; });
 function renderRosterGroup(targetId,items){
  const target=document.getElementById(targetId); if(!target)return;
  items.forEach(item=>{
   const card=document.createElement("article"); card.className="roster-card";
   const art=document.createElement("div"); art.className="roster-art"; art.setAttribute("aria-hidden","true");
-  if(item.emblem){const img=document.createElement("img");img.className="roster-emblem";img.src=item.emblem;img.alt="Official AINUN CORE INSIDE emblem";art.append(img);}else{const mark=document.createElement("span");mark.className="roster-mark";mark.textContent=item.mark;art.append(mark);}
+  const mark=document.createElement("span");mark.className="roster-mark";mark.textContent=item.mark;if(item.portrait){const img=document.createElement("img");img.className="roster-portrait";img.src=item.portrait;img.alt="Potret master "+item.name;img.loading="lazy";img.addEventListener("error",()=>art.replaceChildren(mark),{once:true});art.append(img);}else if(item.emblem){const img=document.createElement("img");img.className="roster-emblem";img.src=item.emblem;img.alt="Official AINUN CORE INSIDE emblem";art.append(img);}else{art.append(mark);}
   const copy=document.createElement("div"); copy.className="roster-copy";
   const kind=document.createElement("span"); kind.className="roster-kind"; kind.textContent=item.kind;
   const name=document.createElement("h4"); name.textContent=item.name;
@@ -160,4 +182,4 @@ renderRosterGroup("roster-agents",rosterGroups.agents);
 renderRosterGroup("roster-hosts",rosterGroups.hosts);
 const rosterCount=rosterGroups.founder.length+rosterGroups.agents.length+rosterGroups.hosts.length;
 const rosterStatus=document.getElementById("roster-asset-status");
-if(rosterStatus)rosterStatus.textContent=rosterCount+" identitas terdaftar: 1 Founder, "+rosterGroups.agents.length+" Living Agents, dan "+rosterGroups.hosts.length+" Host Kelas Santai. Aset karakter individual belum terhubung ke LIA; direktori tidak menampilkan potret atau status kehadiran rekaan.";
+if(rosterStatus)rosterStatus.textContent=rosterCount+" identitas terdaftar: 1 Founder, 17 Living Agents (AINUN CORE + 16 spesialis), dan 3 Host Kelas Santai. Potret Living Agents dimuat dari master FINAL_MASTER_LOCKED IX-V2; salinan AINUN CORE di folder intake tidak dihitung sebagai spesialis tambahan.";
