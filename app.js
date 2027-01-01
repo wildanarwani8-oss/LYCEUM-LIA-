@@ -69,3 +69,26 @@ function updateClock(){
 }
 updateClock();setInterval(updateClock,30000);
 document.querySelector("#workspace-action").addEventListener("click",()=>showToast("Workspace belum tersedia — menunggu integrasi route resmi."));
+
+
+/* CP-LIA-04 — identity asset fallback and truthful availability */
+const identityImages = [...document.querySelectorAll(".identity-art img")];
+let identityAssetsLoaded = 0;
+identityImages.forEach(image => {
+  const frame = image.closest("[data-asset-frame]");
+  const fallback = frame?.querySelector(".asset-fallback");
+  image.addEventListener("load", () => {
+    identityAssetsLoaded += 1;
+    if (fallback) fallback.hidden = true;
+    const status = document.querySelector("#identity-asset-status");
+    if (status) status.textContent = identityAssetsLoaded === identityImages.length
+      ? "Seluruh referensi visual CP-LIA-04 berhasil dimuat."
+      : `${identityAssetsLoaded} dari ${identityImages.length} referensi visual berhasil dimuat.`;
+  }, { once: true });
+  image.addEventListener("error", () => {
+    image.hidden = true;
+    if (fallback) fallback.hidden = false;
+    const status = document.querySelector("#identity-asset-status");
+    if (status) status.textContent = "Sebagian aset visual belum tersedia di repository; identitas dan struktur tetap ditampilkan tanpa gambar pengganti.";
+  }, { once: true });
+});
