@@ -85,3 +85,7 @@
 @media(max-width:380px){.roster-grid{grid-template-columns:1fr}.roster-card{gap:10px}.roster-art{width:40px;height:44px;flex-basis:40px}.roster-copy h4{font-size:13px}.roster-copy p{font-size:8px}}
 
 .roster-emblem{display:block;width:100%;height:100%;object-fit:contain;padding:3px;border-radius:4px}
+
+/* CP-LIA-05C — official LYCEUM identity master, loaded from IX-V2 source of truth */
+.brand-logo{display:block;width:58px;height:58px;flex:0 0 58px;object-fit:contain;object-position:center;border:1px solid rgba(217,182,111,.42);border-radius:5px;background:rgba(8,20,38,.72);padding:2px}
+@media(max-width:760px){.brand-logo{width:46px;height:46px;flex-basis:46px}}
