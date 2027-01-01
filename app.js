@@ -74,21 +74,41 @@ document.querySelector("#workspace-action").addEventListener("click",()=>showToa
 /* CP-LIA-04 — identity asset fallback and truthful availability */
 const identityImages = [...document.querySelectorAll(".identity-art img")];
 let identityAssetsLoaded = 0;
+let identityAssetsFailed = 0;
+const identityStatus = document.querySelector("#identity-asset-status");
+function updateIdentityAssetStatus() {
+  if (!identityStatus) return;
+  const total = identityImages.length;
+  if (identityAssetsLoaded === total) {
+    identityStatus.textContent = "Seluruh referensi visual CP-LIA-04 berhasil dimuat.";
+  } else if (identityAssetsFailed === total) {
+    identityStatus.textContent = "File referensi visual belum tersedia di repository. Slot identitas tetap ditampilkan tanpa gambar pengganti.";
+  } else if (identityAssetsLoaded + identityAssetsFailed === total) {
+    identityStatus.textContent = `${identityAssetsLoaded} dari ${total} referensi visual berhasil dimuat; ${identityAssetsFailed} belum tersedia.`;
+  }
+}
 identityImages.forEach(image => {
   const frame = image.closest("[data-asset-frame]");
   const fallback = frame?.querySelector(".asset-fallback");
-  image.addEventListener("load", () => {
+  const markLoaded = () => {
+    if (image.dataset.assetState) return;
+    image.dataset.assetState = "loaded";
     identityAssetsLoaded += 1;
     if (fallback) fallback.hidden = true;
-    const status = document.querySelector("#identity-asset-status");
-    if (status) status.textContent = identityAssetsLoaded === identityImages.length
-      ? "Seluruh referensi visual CP-LIA-04 berhasil dimuat."
-      : `${identityAssetsLoaded} dari ${identityImages.length} referensi visual berhasil dimuat.`;
-  }, { once: true });
-  image.addEventListener("error", () => {
+    updateIdentityAssetStatus();
+  };
+  const markFailed = () => {
+    if (image.dataset.assetState) return;
+    image.dataset.assetState = "failed";
+    identityAssetsFailed += 1;
     image.hidden = true;
     if (fallback) fallback.hidden = false;
-    const status = document.querySelector("#identity-asset-status");
-    if (status) status.textContent = "Sebagian aset visual belum tersedia di repository; identitas dan struktur tetap ditampilkan tanpa gambar pengganti.";
-  }, { once: true });
+    updateIdentityAssetStatus();
+  };
+  image.addEventListener("load", markLoaded, { once: true });
+  image.addEventListener("error", markFailed, { once: true });
+  if (image.complete) {
+    if (image.naturalWidth > 0) markLoaded();
+    else markFailed();
+  }
 });
