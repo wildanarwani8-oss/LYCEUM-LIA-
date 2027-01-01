@@ -83,3 +83,5 @@
 @media(max-width:1050px){.roster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.roster-section{margin-top:25px}.roster-grid{grid-template-columns:1fr 1fr;gap:7px}.roster-card{padding:8px;gap:7px}.roster-art{width:34px;height:40px;flex-basis:34px}.roster-mark{font-size:12px}.roster-copy h4{font-size:11px}.roster-copy p{font-size:7px}.roster-kind{font-size:6px}.roster-asset-state{font-size:6px}.roster-group-heading>b{font-size:7px}}
 @media(max-width:380px){.roster-grid{grid-template-columns:1fr}.roster-card{gap:10px}.roster-art{width:40px;height:44px;flex-basis:40px}.roster-copy h4{font-size:13px}.roster-copy p{font-size:8px}}
+
+.roster-emblem{display:block;width:100%;height:100%;object-fit:contain;padding:3px;border-radius:4px}
