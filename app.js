@@ -115,7 +115,7 @@ identityImages.forEach(image => {
 
 /* CP-LIA-05B — canonical 21-identity directory; no fabricated presence or portraits */
 const rosterGroups = {
- founder:[{name:"Founder",role:"Otoritas tertinggi · keputusan dan persetujuan final",kind:"FOUNDER",mark:"F"}],
+ founder:[{name:"Founder",role:"Otoritas tertinggi · keputusan dan persetujuan final",kind:"FOUNDER",mark:"F",portrait:"00-FOUNDER/dr-anak-kiri-demograzy.jpg"}],
  agents:[
   {name:"AINUN CORE",role:"Orkestrasi pusat · CEO dan koordinasi agen",kind:"LIVING AGENT · CEO",mark:"AC",emblem:"assets/official-masters/file_000000006dec82078f4f2997912ab875.webp"},
   {name:"ANGEL",role:"Strategy & Social Media · pemimpin divisi",kind:"LIVING AGENT · STRATEGY",mark:"AN"},
@@ -167,13 +167,26 @@ function renderRosterGroup(targetId,items){
  const target=document.getElementById(targetId); if(!target)return;
  items.forEach(item=>{
   const card=document.createElement("article"); card.className="roster-card";
-  const art=document.createElement("div"); art.className="roster-art"; art.setAttribute("aria-hidden","true");
-  const mark=document.createElement("span");mark.className="roster-mark";mark.textContent=item.mark;if(item.portrait){const img=document.createElement("img");img.className="roster-portrait";img.src=item.portrait;img.alt="Potret master "+item.name;img.loading="lazy";img.addEventListener("error",()=>art.replaceChildren(mark),{once:true});art.append(img);}else if(item.emblem){const img=document.createElement("img");img.className="roster-emblem";img.src=item.emblem;img.alt="Official AINUN CORE INSIDE emblem";art.append(img);}else{art.append(mark);}
+  const art=document.createElement("div"); art.className="roster-art";
+  const mark=document.createElement("span");mark.className="roster-mark";mark.textContent=item.mark;mark.setAttribute("aria-hidden","true");
   const copy=document.createElement("div"); copy.className="roster-copy";
   const kind=document.createElement("span"); kind.className="roster-kind"; kind.textContent=item.kind;
   const name=document.createElement("h4"); name.textContent=item.name;
   const role=document.createElement("p"); role.textContent=item.role;
-  const asset=document.createElement("span"); asset.className="roster-asset-state"; asset.textContent="Aset visual belum terhubung";
+  const asset=document.createElement("span"); asset.className="roster-asset-state";
+  if(item.portrait){
+   asset.textContent="Memuat potret master…";
+   const img=document.createElement("img");img.className="roster-portrait";img.src=item.portrait;img.alt="Potret master "+item.name;img.loading="lazy";
+   img.addEventListener("load",()=>{asset.textContent="Potret master · FINAL_MASTER_LOCKED";},{once:true});
+   img.addEventListener("error",()=>{asset.textContent="Potret master gagal dimuat";art.replaceChildren(mark);},{once:true});
+   art.append(img);
+  }else if(item.emblem){
+   asset.textContent="Emblem resmi";
+   const img=document.createElement("img");img.className="roster-emblem";img.src=item.emblem;img.alt="Emblem resmi AINUN CORE INSIDE";art.append(img);
+  }else{
+   asset.textContent="Potret belum tersedia di master library";
+   art.append(mark);
+  }
   copy.append(kind,name,role,asset); card.append(art,copy); target.append(card);
  });
 }
