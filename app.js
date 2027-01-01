@@ -141,7 +141,7 @@ const rosterGroups = {
   {name:"Asep Sekelekton",role:"Host Kelas Santai · maskot skeleton hidup",kind:"HOST KELAS SANTAI",mark:"AS"}
  ]
 };
-/* CP-LIA-07 — canonical character portraits from IX-V2 FINAL_MASTER_LOCKED library */
+/* CP-LIA-07 — canonical character portraits from IC-V2 FINAL_MASTER_LOCKED library */
 const portraitRoot = "https://raw.githubusercontent.com/wildanarwani8-oss/LYCEUM-IC-V2/feature/lyceum-character-library-consolidation/public/assets/lyceum-character-library/";
 const agentPortraits = {
  "AINUN CORE": "01-AINUN-CORE/ainun-core.jpg",
@@ -162,6 +162,7 @@ const agentPortraits = {
  "IBN KHALDUN": "02-LIVING-AGENTS/ibn-khaldun.jpg",
  "NAGITA": "02-LIVING-AGENTS/nagita.jpg"
 };
+rosterGroups.founder.forEach(item => { item.portrait = portraitRoot + item.portrait; });
 rosterGroups.agents.forEach(item => { item.portrait = agentPortraits[item.name] ? portraitRoot + agentPortraits[item.name] : null; });
 function renderRosterGroup(targetId,items){
  const target=document.getElementById(targetId); if(!target)return;
@@ -195,4 +196,4 @@ renderRosterGroup("roster-agents",rosterGroups.agents);
 renderRosterGroup("roster-hosts",rosterGroups.hosts);
 const rosterCount=rosterGroups.founder.length+rosterGroups.agents.length+rosterGroups.hosts.length;
 const rosterStatus=document.getElementById("roster-asset-status");
-if(rosterStatus)rosterStatus.textContent=rosterCount+" identitas terdaftar: 1 Founder, 17 Living Agents (AINUN CORE + 16 spesialis), dan 3 Host Kelas Santai. Potret Living Agents dimuat dari master FINAL_MASTER_LOCKED IX-V2; salinan AINUN CORE di folder intake tidak dihitung sebagai spesialis tambahan.";
+if(rosterStatus)rosterStatus.textContent=rosterCount+" identitas terdaftar: 1 Founder, 17 Living Agents (AINUN CORE + 16 spesialis), dan 3 Host Kelas Santai. Potret Living Agents dimuat dari master FINAL_MASTER_LOCKED IC-V2; salinan AINUN CORE di folder intake tidak dihitung sebagai spesialis tambahan.";
