@@ -44,3 +44,14 @@
 .asset-status{font-size:9px;line-height:1.5;color:#8192a5;margin:9px 2px 0}
 @media(max-width:760px){.identity-grid{grid-template-columns:1fr;gap:9px}.identity-card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:116px}.identity-art{height:100%;min-height:116px}.identity-copy{padding:12px}.identity-copy h3{font-size:16px}.identity-copy p{font-size:9px}.identity-role{font-size:7px}.identity-note{font-size:7px;padding:6px 8px}}
 @media(prefers-reduced-motion:reduce){.identity-card{transition:none}}
+
+
+/* CP-LIA-04 — explicit governance hierarchy and asset fallback */
+.authority-banner{display:grid;grid-template-columns:auto minmax(0,1fr) 1px minmax(0,1fr);align-items:center;gap:14px;padding:13px 15px;margin:-1px 0 11px;border:1px solid rgba(217,182,111,.2);border-radius:9px;background:linear-gradient(110deg,rgba(217,182,111,.09),rgba(15,35,57,.76) 48%,rgba(15,35,57,.55))}
+.authority-symbol{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(217,182,111,.35);border-radius:50%;color:var(--gold);font-size:18px}
+.authority-banner strong{display:block;margin-top:3px;color:#f2e6d1;font:600 15px var(--serif)}
+.authority-banner p{margin:3px 0 0;color:#aab7c3;font-size:9px;line-height:1.5}
+.authority-divider{height:37px;background:var(--line)}
+.asset-fallback[hidden]{display:none}
+.identity-art img[hidden]{display:none}
+@media(max-width:760px){.authority-banner{grid-template-columns:auto minmax(0,1fr);gap:8px 11px;padding:12px}.authority-symbol{grid-row:1 / span 2}.authority-divider{display:none}.authority-banner>div:last-child{grid-column:2;border-top:1px solid var(--line);padding-top:8px}.authority-banner strong{font-size:14px}}
