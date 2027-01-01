@@ -1,5 +1,14 @@
 # LYCEUM | IX FABER LUDENS — LIA
 
+## CP-LIA-04 — Identity integration
+
+- Added the Founder/CEO identity distinction: Founder remains the highest authority; AINUN CORE is the CEO and agent coordinator.
+- Added the three `Host Kelas Santai` identities: Pak Guru Aidan, Kristoper Asnawi, and Asep Sekelekton.
+- Added reference-image slots for the AINUN command-center artwork, trio character sheet, and Gerbang Akademi Lebak Cawene reference.
+- Image paths are reserved under `assets/identity/` and `assets/world/`. The optimized WebP binaries still need to be uploaded; the UI shows honest fallback states until then.
+- This checkpoint does not merge, deploy, or enable live workspace/data integrations.
+
+
 Founder-facing visual command-center experience for Lebak Cawene World.
 
 ## CP-LIA-03 — Reference fidelity pass
