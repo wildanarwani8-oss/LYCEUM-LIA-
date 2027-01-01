@@ -108,3 +108,7 @@
 
 /* CP-LIA-07 — portrait rendering for canonical Living Agent masters */
 .roster-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:4px}
+
+
+/* CP-LIA-11 — mobile map containment: keep every campus zone inside the viewport */
+@media(max-width:760px){.campus-map{width:100%;height:100%;left:0;inset-block:0}.world-frame{overflow:hidden}}
