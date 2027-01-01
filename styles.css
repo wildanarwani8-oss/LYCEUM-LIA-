@@ -55,3 +55,9 @@
 .asset-fallback[hidden]{display:none}
 .identity-art img[hidden]{display:none}
 @media(max-width:760px){.authority-banner{grid-template-columns:auto minmax(0,1fr);gap:8px 11px;padding:12px}.authority-symbol{grid-row:1 / span 2}.authority-divider{display:none}.authority-banner>div:last-child{grid-column:2;border-top:1px solid var(--line);padding-top:8px}.authority-banner strong{font-size:14px}}
+
+/* CP-LIA-05 — reference-matched eagle sculpture */
+.ainun-eagle{overflow:visible;filter:drop-shadow(0 4px 4px rgba(0,0,0,.36))}
+.ainun-eagle .eagle-wing{transform-box:fill-box;transform-origin:50% 80%}
+.ainun-eagle .eagle-tail{filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.ainun-eagle .ainun-emblem-text{font-size:3.5px;letter-spacing:.1px}
