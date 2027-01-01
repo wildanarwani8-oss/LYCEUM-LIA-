@@ -1,5 +1,14 @@
 # LYCEUM | IX FABER LUDENS — LIA
 
+## CP-LIA-05B — 21-identity directory
+
+- Added the canonical LIA grouping: 1 Founder, 17 Living Agents, and 3 Host Kelas Santai.
+- Added all 17 agent identities and their documented organizational placements from the IX-V2 governance blueprint.
+- The directory is an identity/mandate registry only. It does not claim runtime availability, current presence, activity, or completion status.
+- Initials are neutral placeholders, not character portraits. Individual character artwork is not substituted with generated portraits.
+- Branch inspection of all nine currently listed IX-V2 branches found the two official institutional identity masters on the official identity branch; no 21-character portrait set was verified in those repository trees. This does not rule out assets in another source or Library location.
+
+
 ## CP-LIA-05A — Gate eagle reference fidelity
 
 - Reworked the gate sculpture to follow the Founder-supplied reference: frontal white eagle head, gold hooked beak, broad symmetrical wings with layered brown-gold flight feathers, fanned white tail, and a blue-gold chest shield.
