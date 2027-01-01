@@ -26,3 +26,21 @@
 .host-name{fill:#f7e9ca;text-anchor:middle;font:700 7px Arial,sans-serif;letter-spacing:.25px;paint-order:stroke;stroke:#10243b;stroke-width:2.5px;stroke-linejoin:round}
 .courtyard-hosts{pointer-events:none}
 @media(max-width:760px){.host-name{font-size:6px}.ainun-emblem-text{font-size:4px}.gate-inscription{font-size:5.5px}}
+
+
+/* CP-LIA-04 — identity and character integration */
+.identity-section{margin-top:25px}
+.identity-note{font-size:8px;letter-spacing:.15em;color:#a99a7b;border:1px solid var(--line);border-radius:20px;padding:7px 10px}
+.identity-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.identity-card{min-width:0;overflow:hidden;border:1px solid rgba(218,184,116,.18);border-radius:10px;background:linear-gradient(145deg,rgba(20,43,68,.86),rgba(9,25,43,.92))}
+.identity-art{height:148px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#31516a,#10243b 72%);display:grid;place-items:center}
+.identity-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.identity-art-wide img{object-position:center 30%}
+.asset-fallback{position:absolute;inset:0;display:grid;place-items:center;color:rgba(225,198,145,.7);font:600 42px var(--serif);letter-spacing:.12em}
+.identity-copy{padding:13px 14px 15px}
+.identity-role{font-size:8px;letter-spacing:.13em;color:#c5a66b;font-weight:700}
+.identity-copy h3{font:600 18px var(--serif);margin:7px 0 5px;color:#f2e7d5}
+.identity-copy p{font-size:10px;line-height:1.65;color:#a9b6c4;margin:0}
+.asset-status{font-size:9px;line-height:1.5;color:#8192a5;margin:9px 2px 0}
+@media(max-width:760px){.identity-grid{grid-template-columns:1fr;gap:9px}.identity-card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:116px}.identity-art{height:100%;min-height:116px}.identity-copy{padding:12px}.identity-copy h3{font-size:16px}.identity-copy p{font-size:9px}.identity-role{font-size:7px}.identity-note{font-size:7px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.identity-card{transition:none}}
