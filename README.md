@@ -2,10 +2,10 @@
 
 ## CP-LIA-04 — Identity integration
 
-- Added the Founder/CEO identity distinction: Founder remains the highest authority; AINUN CORE is the CEO and agent coordinator.
+- Added an explicit authority banner: Founder holds final authority; AINUN CORE is CEO and coordinates agents within the Founder-approved scope.
 - Added the three `Host Kelas Santai` identities: Pak Guru Aidan, Kristoper Asnawi, and Asep Sekelekton.
 - Added reference-image slots for the AINUN command-center artwork, trio character sheet, and Gerbang Akademi Lebak Cawene reference.
-- Image paths are reserved under `assets/identity/` and `assets/world/`. The optimized WebP binaries still need to be uploaded; the UI shows honest fallback states until then.
+- Image paths are reserved under `assets/identity/` and `assets/world/`. The optimized WebP binaries still need to be uploaded; the UI shows honest fallback states until then. Cached, loaded, and missing-image states are handled explicitly.
 - This checkpoint does not merge, deploy, or enable live workspace/data integrations.
 
 
