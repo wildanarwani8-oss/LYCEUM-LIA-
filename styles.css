@@ -97,3 +97,10 @@
   .mobile-zone-list button{min-height:44px}
   .primary-action{min-height:44px}
 }
+
+/* CP-LIA-06B — complete minimum-size coverage for mobile navigation */
+@media(max-width:760px){
+  .nav-link{min-height:44px}
+  .mobile-zone-list button{min-height:44px}
+  .nav-link:focus-visible,.mobile-zone-list button:focus-visible,.icon-button:focus-visible,.close-panel:focus-visible,.primary-action:focus-visible{outline:2px solid #f1d18b;outline-offset:2px}
+}
