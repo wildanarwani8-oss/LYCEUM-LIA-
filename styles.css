@@ -147,3 +147,10 @@
 .campus-garden-border{fill:none;stroke:#9aab7c;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 7;stroke-opacity:.48}
 .campus-stone-markers{fill:#e4d2ad;fill-opacity:.2;stroke:#f1dfbd;stroke-width:.8;stroke-opacity:.18}
 @media(max-width:760px){.campus-ground-details{opacity:.82}}
+
+
+/* CP-LIA-19 — monumental gate stonework: column fluting, cornice and roofline accents */
+.gate-stone-ornament{pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.gate-stone-ornament path{vector-effect:non-scaling-stroke}
+.gate-zone .gate-stone-ornament{opacity:.9}
+@media(max-width:760px){.gate-zone .gate-stone-ornament{opacity:.76}}
