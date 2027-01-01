@@ -117,7 +117,7 @@ identityImages.forEach(image => {
 const rosterGroups = {
  founder:[{name:"Founder",role:"Otoritas tertinggi · keputusan dan persetujuan final",kind:"FOUNDER",mark:"F"}],
  agents:[
-  {name:"AINUN CORE",role:"Orkestrasi pusat · CEO dan koordinasi agen",kind:"LIVING AGENT · CEO",mark:"AC"},
+  {name:"AINUN CORE",role:"Orkestrasi pusat · CEO dan koordinasi agen",kind:"LIVING AGENT · CEO",mark:"AC",emblem:"assets/official-masters/file_000000006dec82078f4f2997912ab875.webp"},
   {name:"ANGEL",role:"Strategy & Social Media · pemimpin divisi",kind:"LIVING AGENT · STRATEGY",mark:"AN"},
   {name:"ODYSSEUS",role:"Strategic scenario analysis · partner",kind:"LIVING AGENT · STRATEGY",mark:"OD"},
   {name:"ROBERT",role:"Technology, Website & Apps · pemimpin divisi",kind:"LIVING AGENT · TECHNOLOGY",mark:"RO"},
@@ -146,7 +146,7 @@ function renderRosterGroup(targetId,items){
  items.forEach(item=>{
   const card=document.createElement("article"); card.className="roster-card";
   const art=document.createElement("div"); art.className="roster-art"; art.setAttribute("aria-hidden","true");
-  const mark=document.createElement("span"); mark.className="roster-mark"; mark.textContent=item.mark; art.append(mark);
+  if(item.emblem){const img=document.createElement("img");img.className="roster-emblem";img.src=item.emblem;img.alt="Official AINUN CORE INSIDE emblem";art.append(img);}else{const mark=document.createElement("span");mark.className="roster-mark";mark.textContent=item.mark;art.append(mark);}
   const copy=document.createElement("div"); copy.className="roster-copy";
   const kind=document.createElement("span"); kind.className="roster-kind"; kind.textContent=item.kind;
   const name=document.createElement("h4"); name.textContent=item.name;
